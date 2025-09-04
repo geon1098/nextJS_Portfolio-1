@@ -7,7 +7,7 @@ const Footer = () => {
             © 2024 포트폴리오. All rights reserved.
           </p>
           <p className="text-sm text-gray-500 dark:text-gray-400 mt-2">
-            Made with ❤️ by Developer
+            Made with ❤️ by 남건우
           </p>
         </div>
       </div>
